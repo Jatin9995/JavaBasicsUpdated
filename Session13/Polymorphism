@@ -1,0 +1,60 @@
+Polymorphism
+--------------------
+The word polymorphism means having many forms. 
+In Java (and other object-oriented languages), it means that one thing can behave in different ways.
+Simple Example:
+Imagine you have a remote control.
+
+You can use the same remote to control a TV, a speaker, or an AC — just in different ways.
+The remote is the same, but the output depends on the device you’re using it on.
+That's polymorphism — same method or name, but different behavior based on the object.
+It enables a single action to behave differently based on the object or context it's working with, enhancing flexibility and reusability in code.
+
+
+There are two types of polymorphism:
+---------------------------------------------------
+1. Compile-time (Method Overloading)	Same method name, different parameters
+2. Run-time (Method Overriding)	Child class changes the behavior of a parent class method
+
+
+
+Method overloading
+------------------------
+With method overloading, multiple methods can have the same name with different parameters number and different parameter data types.
+
+example:-
+int myMethod(int x)
+float myMethod(float x)
+double myMethod(double x, double y)
+
+Advantages of method overloading
+-----------------------------------------
+save memory
+increase the readability of the program.
+
+Different ways to overload the method.
+---------------------------------------------
+There are two ways to overload the method.
+By changing number of parameters
+By changing the datatype 
+
+---------------------------------------------------------------------------------------------------------------------------
+
+Constructor overloading
+--------------------------------------------
+same like method overloading. multiple constructor can have
+	 * same name
+	 * different parameter number
+	 * different parameter data type
+	 
+	 
+Main method overloading
+--------------------------------------------------------
+Yes, we can overload main method
+application entry point will be 
+public static void main(String[] args){
+}	 
+
+application execute to main method se he hoga chahea main method k name se kitne bhi method banao.
+
+
